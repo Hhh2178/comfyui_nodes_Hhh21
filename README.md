@@ -1,2 +1,2 @@
-# comfyui_nodes_Hhh21
-一些自建的comfyui节点
+# gemini-Hhh (simplified)
+Simplified node: no memory, no auto-naming, no session files. API key saved if provided, but not announced in responses.
